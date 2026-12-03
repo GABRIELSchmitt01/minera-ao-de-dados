@@ -229,14 +229,20 @@ O `.gitignore` exclui `.venv/`, caches Python/Jupyter, `data/raw/*.csv`, `models
 
 A decisão de versionar `titanic/` e `modelo_final.joblib` é intencional: são os artefatos mínimos para que os notebooks e a interface funcionem diretamente após um clone, sem download autenticado nem reexecução de treino. As duplicatas e o artefato intermediário ficaram de fora para não publicar arquivos desnecessários.
 
-**Repositório Git:** o projeto está em um repositório próprio e único, inicializado nesta pasta (`Titanic-Analytics/`), com o commit inicial local já criado. Não utilize o repositório da pasta pessoal nem o remoto de outros projetos. Ainda não há remoto configurado: para publicar, configure-o com a **URL real do repositório GitHub "Titanic Analytics"** e faça o push:
+**Repositório Git:** o projeto está em um repositório único nesta pasta (`Titanic-Analytics/`), com o branch `master` publicado em `https://github.com/GABRIELSchmitt01/minera-ao-de-dados`. Não utilize o repositório da pasta pessoal nem o remoto de outros projetos. O `origin` foi configurado com a URL fornecida por quem publica; nenhum endereço inventado foi utilizado.
+
+Em outro computador, basta clonar (a pasta local terá o nome do repositório, `minera-ao-de-dados`) e seguir a seção "Como instalar e executar":
 
 ```bash
-git remote add origin <URL_DO_REPOSITORIO_GITHUB>
-git push -u origin master
+git clone https://github.com/GABRIELSchmitt01/minera-ao-de-dados.git
+cd minera-ao-de-dados
 ```
 
-A URL deve ser fornecida por quem publica; nenhum endereço inventado foi configurado e nenhum push foi executado automaticamente.
+Para enviar alterações futuras:
+
+```bash
+git push
+```
 
 ## Status do projeto
 
@@ -251,5 +257,5 @@ A URL deve ser fornecida por quem publica; nenhum endereço inventado foi config
 - [x] 418 previsões geradas e `submission.csv` validado
 - [x] Interface Streamlit integrada ao `modelo_final.joblib`
 - [x] Documentação de instalação, notebooks, interface e reprodução em outro computador
-- [ ] Configuração do remoto e publicação no GitHub (depende da URL do repositório)
+- [x] Configuração do remoto e publicação no GitHub (`master` em `GABRIELSchmitt01/minera-ao-de-dados`)
 - [ ] Envio ao Kaggle e obtenção de pontuação externa (fora do escopo do trabalho local)
