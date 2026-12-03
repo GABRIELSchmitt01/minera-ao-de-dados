@@ -1,0 +1,49 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Testes e ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Dados do Kaggle: só as cópias duplicadas em data/raw/ ficam de fora.
+# titanic/ É versionada: é a fonte lida pelos notebooks e pela interface.
+data/raw/*.csv
+
+# Artefatos de modelos: só o pipeline final usado pela interface é versionado.
+# melhor_modelo.joblib é gerado localmente pelo notebook 03 (ver README).
+models/*
+!models/.gitkeep
+!models/modelo_final.joblib
+
+# Figuras geradas
+reports/figures/*
+!reports/figures/.gitkeep
+
+# Streamlit (credenciais locais, se um dia forem criadas)
+.streamlit/secrets.toml
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

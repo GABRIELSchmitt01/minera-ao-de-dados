@@ -1,0 +1,14 @@
+# Dependências diretas do Titanic Analytics
+# Versões instaladas e verificadas no ambiente virtual (.venv) em 2026-12-03
+# Python 3.12.10
+# Instalação: python -m pip install -r requirements.txt
+
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+joblib==1.6.0
+jupyter==1.1.1
+ipykernel==7.4.0
+streamlit==1.68.0
