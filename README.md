@@ -229,7 +229,7 @@ O `.gitignore` exclui `.venv/`, caches Python/Jupyter, `data/raw/*.csv`, `models
 
 A decisão de versionar `titanic/` e `modelo_final.joblib` é intencional: são os artefatos mínimos para que os notebooks e a interface funcionem diretamente após um clone, sem download autenticado nem reexecução de treino. As duplicatas e o artefato intermediário ficaram de fora para não publicar arquivos desnecessários.
 
-**Repositório Git:** o projeto está em um repositório próprio e único, inicializado nesta pasta (`Titanic-Analytics/`). Não utilize o repositório da pasta pessoal nem o remoto de outros projetos. Para publicar, configure o remoto com a **URL real do repositório GitHub "Titanic Analytics"** e faça o push:
+**Repositório Git:** o projeto está em um repositório próprio e único, inicializado nesta pasta (`Titanic-Analytics/`), com o commit inicial local já criado. Não utilize o repositório da pasta pessoal nem o remoto de outros projetos. Ainda não há remoto configurado: para publicar, configure-o com a **URL real do repositório GitHub "Titanic Analytics"** e faça o push:
 
 ```bash
 git remote add origin <URL_DO_REPOSITORIO_GITHUB>
